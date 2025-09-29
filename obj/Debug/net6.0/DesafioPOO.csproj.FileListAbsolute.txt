@@ -1,0 +1,14 @@
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\bin\Debug\net6.0\DesafioPOO.exe
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\bin\Debug\net6.0\DesafioPOO.deps.json
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\bin\Debug\net6.0\DesafioPOO.runtimeconfig.json
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\bin\Debug\net6.0\DesafioPOO.dll
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\bin\Debug\net6.0\DesafioPOO.pdb
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\DesafioPOO.GeneratedMSBuildEditorConfig.editorconfig
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\DesafioPOO.AssemblyInfoInputs.cache
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\DesafioPOO.AssemblyInfo.cs
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\DesafioPOO.csproj.CoreCompileInputs.cache
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\DesafioPOO.dll
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\refint\DesafioPOO.dll
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\DesafioPOO.pdb
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\DesafioPOO.genruntimeconfig.cache
+F:\Desenvolvimentos\Dio\Dio-trilha-net-poo-desafio\obj\Debug\net6.0\ref\DesafioPOO.dll
